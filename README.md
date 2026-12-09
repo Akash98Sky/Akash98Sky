@@ -19,13 +19,10 @@
 
 ## :zap: Recent Activity:
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 8th, 2026
+Last Updated: Wednesday, December 9th, 2026
 <!--RECENT_ACTIVITY:last_update_end-->
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [Akash98Sky/auto_job_application](https://github.com/Akash98Sky/auto_job_application)<br>
-2. ⬆️ Pushed undefined commit(s) to [Akash98Sky/auto_job_application](https://github.com/Akash98Sky/auto_job_application)<br>
-3. ⬆️ Pushed undefined commit(s) to [Akash98Sky/auto_job_application](https://github.com/Akash98Sky/auto_job_application)<br>
-4. ⭐ Starred [Soujannya16/naukri-auto-update](https://github.com/Soujannya16/naukri-auto-update)<br>
+1. ⭐ Starred [Soujannya16/naukri-auto-update](https://github.com/Soujannya16/naukri-auto-update)<br>
 <!--RECENT_ACTIVITY:end-->
 
 
